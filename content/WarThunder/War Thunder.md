@@ -3,13 +3,65 @@
 Что бы получить полную полезку надо набить за 15 минут 600★
 Для того что бы дали лапочки за посадку, сделать любое действие и провисеть в воздухе больше 15 минут
 
-Скорость фарма в минуту
+Скорость фарма в минуту с ПРЕМОМ
 
-| Самолёт                                      | 💡  | 🦁   | 💡 +15%     |
-| -------------------------------------------- | --- | ---- | ----------- |
-| Су-34                                        | 530 | 2183 |             |
-| F-2 ADTW![[Pasted image 20261007114331.png]] | 960 | 3780 | 1099(14.5%) |
-| Mirage 4000                                  | 483 | 2164 |             |
+| Самолёт                                      | ★   | 💡  | 🦁   | 💡 +15%     |
+| -------------------------------------------- | --- | --- | ---- | ----------- |
+| Су-34                                        |     | 530 | 2183 |             |
+| F-2 ADTW![[Pasted image 20261007114331.png]] |     | 960 | 3780 | 1099(14.5%) |
+| Mirage 4000                                  |     | 483 | 2164 |             |
+| F-15 M                                       | 728 | 614 | 2011 |             |
+
+
+<table style="width: 100%; border-collapse: collapse; text-align: center;">
+  <thead>
+    <tr>
+      <th rowspan="2" style="font-weight: bold; text-align: left;">Самолёт</th>
+      <th colspan="2" style="font-weight: bold;">Чистая полезка</th>
+      <th colspan="2" style="font-weight: bold;">Поражение</th>
+      <th colspan="2" style="font-weight: bold;">Победа</th>
+    </tr>
+    <tr>
+      <th>💡</th>
+      <th>🦁</th>
+      <th>💡</th>
+      <th>🦁</th>
+      <th>💡</th>
+      <th>🦁</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left;">Су-34</td>
+      <td>530</td>
+      <td>2183</td>
+      <td>530</td>
+      <td>2183</td>
+      <td>530</td>
+      <td>2183</td>
+    </tr>
+    <tr>
+      <td style="text-align: left;">F-2 ADTW</td>
+      <td>960</td>
+      <td>3780</td>
+      <td>960</td>
+      <td>3780</td>
+      <td>960</td>
+      <td>3780</td>
+    </tr>
+    <tr>
+      <td style="text-align: left;">Mirage 4000</td>
+      <td>483</td>
+      <td>2164</td>
+      <td>483</td>
+      <td>2164</td>
+      <td>483</td>
+      <td>2164</td>
+    </tr>
+  </tbody>
+</table>
+
+
 
 ## Стоимость в золотых орлов в рублях
 
